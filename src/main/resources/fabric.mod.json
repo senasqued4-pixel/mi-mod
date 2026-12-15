@@ -1,0 +1,23 @@
+{
+ "schemaVersion": 1,
+ "id": "acechador",
+ "version": "1.0.0",
+ "name": "El Acechador",
+ "description": "Terror psicológico: algo te observa.",
+ "environment": "*",
+ "entrypoints": {
+  "main": [
+   "com.acechador.AcechadorMod"
+  ],
+  "client": [
+   "com.acechador.ClientEvents"
+  ]
+ },
+ "depends": {
+  "fabricloader": ">=0.15.0",
+  "minecraft": "1.20.1",
+  "java": ">=17",
+  "fabric-api": "*",
+  "geckolib": ">=4.4"
+ }
+}
